@@ -5,7 +5,9 @@
 `import json`
 
 `import decimal`
+
 `from boto3.dynamodb.conditions import Key, Attr`
+
 `from botocore.exceptions import ClientError`
 
 `print('Loading function')`
